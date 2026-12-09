@@ -155,3 +155,4 @@ VITE_AI_BASE_URL=https://api.openai.com/v1   # OpenAI-compatible only
 ## Creator
 
 Naman Vaish
+live Url :- https://breakeventrio.vercel.app
